@@ -67,8 +67,24 @@ const moveCarousel = (e, direction) => {
         featureArt(artInFocus);
         btnRight.classList.remove("btnDisabled");
         btnRight.removeAttribute("disabled");
+      } else if (direction === "next") {
+        artInFocus = (parseInt(artInFocus, 10) + 1).toString();
+        featureArt(artInFocus);
+        btnLeft.removeAttribute("disabled");
+        btnLeft.classList.remove("btnDisabled");
+        // Now we're on article 4, so disable the right arrow
+        btnRight.setAttribute("disabled", "");
+        btnRight.classList.add("btnDisabled");
       }
       break;
+      
+    case 4:
+      if (direction === "prev") {
+        artInFocus = (parseInt(artInFocus, 10) - 1).toString();
+        featureArt(artInFocus);
+        btnRight.removeAttribute("disabled");
+        btnRight.classList.remove("btnDisabled");
+        break;
   }
 };
 
