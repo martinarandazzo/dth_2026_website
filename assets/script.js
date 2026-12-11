@@ -53,9 +53,8 @@ const moveCarousel = (e, direction) => {
         console.log(typeof artInFocus);
         console.log(artInFocus);
         artInFocus = artInFocus.toString();
-        e.srcElement.setAttribute("disabled", "");
-        e.srcElement.classList.add("btnDisabled");
-        featureArt(artInFocus);
+      
+       featureArt(artInFocus);
       }
       break;
     case 3:
@@ -72,7 +71,7 @@ const moveCarousel = (e, direction) => {
         featureArt(artInFocus);
         btnLeft.removeAttribute("disabled");
         btnLeft.classList.remove("btnDisabled");
-        // Now we're on article 4, so disable the right arrow
+       
         btnRight.setAttribute("disabled", "");
         btnRight.classList.add("btnDisabled");
       }
@@ -87,7 +86,10 @@ const moveCarousel = (e, direction) => {
       }
         break;
   }
+
 };
+
+
 
 // only pages that have a carousel get the buttons wired up
 if (btnLeft && btnRight) {
