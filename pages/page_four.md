@@ -54,3 +54,6 @@ Moreover, this might also create a slippery slope where these mandatory biometri
 ## References
 [the local dk robotic calls](https://www.thelocal.dk/20240129/hang-up-danish-police-warn-against-english-robot-voice-phone-scam)
 [reddit](https://www.reddit.com/r/copenhagen/comments/15kg96f/call_from_police/)
+[spoofing 1](https://www.malwarebytes.com/spoofing)
+[spoofing 2](https://www.cisco.com/site/us/en/learn/topics/security/what-is-spoofing.html)
+[call spoofing](https://www.experian.com/blogs/ask-experian/what-is-call-spoofing/)
